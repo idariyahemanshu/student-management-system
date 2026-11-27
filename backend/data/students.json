@@ -1,0 +1,29 @@
+[
+  {
+    "id": "demo-1",
+    "name": "Aarav Patel",
+    "rollNo": "STU001",
+    "email": "aarav@example.com",
+    "course": "Computer Science",
+    "year": "Second Year",
+    "createdAt": "2026-11-01T09:00:00.000Z"
+  },
+  {
+    "id": "demo-2",
+    "name": "Diya Sharma",
+    "rollNo": "STU002",
+    "email": "diya@example.com",
+    "course": "Information Technology",
+    "year": "First Year",
+    "createdAt": "2026-11-02T09:00:00.000Z"
+  },
+  {
+    "id": "demo-3",
+    "name": "Kabir Shah",
+    "rollNo": "STU003",
+    "email": "kabir@example.com",
+    "course": "Computer Science",
+    "year": "Third Year",
+    "createdAt": "2026-11-03T09:00:00.000Z"
+  }
+]

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Management System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="brand-icon">S</span><div><strong>CampusDesk</strong><small>STUDENT MANAGEMENT</small></div></div>
+    <span class="top-tag">MINI PROJECT</span>
+  </header>
+  <main class="container">
+    <section class="welcome">
+      <div><p class="eyebrow">ACADEMIC ADMINISTRATION</p><h1>Student Management</h1><p class="sub">Manage student records in one simple dashboard.</p></div>
+      <button class="primary" id="addBtn">＋ Add Student</button>
+    </section>
+    <section class="stats">
+      <article class="stat-card"><span class="stat-label">TOTAL STUDENTS</span><strong id="totalCount">—</strong><span class="stat-foot">Registered records</span></article>
+      <article class="stat-card"><span class="stat-label">COURSES</span><strong id="courseCount">—</strong><span class="stat-foot">Unique courses</span></article>
+      <article class="stat-card"><span class="stat-label">ACADEMIC YEARS</span><strong id="yearCount">—</strong><span class="stat-foot">Years represented</span></article>
+    </section>
+    <section class="panel">
+      <div class="panel-head"><div><h2>Student Directory</h2><p>View and manage registered students</p></div>
+        <input id="searchInput" class="search" type="search" placeholder="⌕  Search students..." aria-label="Search students">
+      </div>
+      <div id="notice" class="notice" role="status"></div>
+      <div class="table-wrap"><table><thead><tr><th>STUDENT</th><th>ROLL NUMBER</th><th>COURSE</th><th>YEAR</th><th>ACTIONS</th></tr></thead><tbody id="studentRows"></tbody></table></div>
+      <p id="emptyState" class="empty" hidden>No students found. Add a student to get started.</p>
+      <div class="table-foot"><span id="recordCount">Loading records…</span><span>Student records</span></div>
+    </section>
+    <p class="footer">CampusDesk · Student Management System · Mini Project</p>
+  </main>
+
+  <div class="modal-backdrop" id="modal" hidden>
+    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-head"><div><p class="eyebrow">STUDENT DETAILS</p><h2 id="modalTitle">Add New Student</h2></div><button class="close" id="closeBtn" aria-label="Close">×</button></div>
+      <form id="studentForm">
+        <label>Full Name<input name="name" required maxlength="80" placeholder="e.g. Aarav Patel"></label>
+        <label>Roll Number<input name="rollNo" required maxlength="30" placeholder="e.g. STU004"></label>
+        <label>Email Address<input name="email" type="email" required placeholder="student@example.com"></label>
+        <label>Course<input name="course" required maxlength="80" placeholder="e.g. Computer Science"></label>
+        <label>Academic Year<select name="year" required><option value="">Select year</option><option>First Year</option><option>Second Year</option><option>Third Year</option><option>Final Year</option></select></label>
+        <p id="formError" class="form-error"></p>
+        <div class="form-actions"><button type="button" class="secondary" id="cancelBtn">Cancel</button><button class="primary" type="submit" id="saveBtn">Save Student</button></div>
+      </form>
+    </section>
+  </div>
+  <script src="config.js"></script><script src="app.js"></script>
+</body>
+</html>
